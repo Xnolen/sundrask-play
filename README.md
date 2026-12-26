@@ -1,6 +1,6 @@
 # Sundrask — browser mirror
 
-Browser build of [Sundrask](https://xnole.itch.io/sundrask) 0.1.1, for players who cannot reach itch.io's game server.
+Browser build of [Sundrask](https://xnole.itch.io/sundrask) 0.1.2, for players who cannot reach itch.io's game server.
 
 Play: https://xnolen.github.io/sundrask-play/
 
